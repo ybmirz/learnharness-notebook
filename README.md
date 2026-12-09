@@ -30,3 +30,7 @@ The teacher and practice agents get read-only access to your notes through the `
 ## Build
 
 Edit `src/`, run `node build.mjs`, then restart the app.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
